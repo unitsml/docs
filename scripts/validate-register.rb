@@ -6,7 +6,7 @@ require "yaml"
 
 SERIES_TITLE = { "unitsml" => "UnitsML", "plurimath" => "Plurimath", "pm" => "Plurimath",
                  "asciimath" => "asciimath", "pma" => "pma" }.freeze
-SERIES_RANGE = { "unitsml" => 36812..36819, "plurimath" => 1..4, "pm" => 1001..1999,
+SERIES_RANGE = { "unitsml" => 36812..36820, "plurimath" => 1..4, "pm" => 1001..1999,
                  "asciimath" => 1..2, "pma" => 1..1 }.freeze
 REQUIRED_SECTIONS = %w[00-foreword 00-introduction 01-scope 02-norm-refs
                        03-terms 04-conventions 99-bibliography].freeze
