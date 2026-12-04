@@ -23,10 +23,11 @@ A quantity form:
 {
   "quantity": "q:length",
   "locale": "fr",
-  "value": "longueur",
-  "status": "imported",
+  "width": "long",
+  "display_name": "longueur",
+  "status": "verified",
   "source": { "corpus": "unitsdb", "lang": "fr" }
 }
 ----
 
-The machine-readable JSON Schema and the conformance corpus are maintained with the reference implementation; this annex is illustrative.
+The machine-readable JSON Schema (schema 1.1.0) and the conformance corpus are maintained with the reference implementation; this annex is illustrative.

@@ -10,3 +10,5 @@ The corpus is versioned and checksummed (CalConnect 36819). It carries, at minim
 - provider vectors: operation × input → expected data or error.
 
 Annex A gives representative vectors. The reference implementation and parity runtimes replay the same corpus byte-identically.
+
+The reference corpus (`conformance/index.json`, schema 1.1.0, corpus 2026.12.1) is generated from the pinned CLDR 49 bake and UnitsDB data: 1,949 unit forms, 10 quantity forms and 1,976 vectors over eight locales (`en`, `fr`, `fr-CA`, `ru`, `ar`, `ja`, `zh`, `af`), three widths and all six CLDR plural categories. A manifest seals it with its sha256, the source releases and the counts; CI regenerates it from the pinned sources and requires a byte-identical diff. The Ruby, TypeScript, Python and Rust runtimes replay every vector.

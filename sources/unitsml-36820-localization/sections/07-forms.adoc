@@ -12,13 +12,13 @@ LocalizedUnitForm {
   source:       { corpus, release, id, pattern } | { corpus: unitsdb, lang } | manual
 }
 
-LocalizedQuantityForm { quantity: "q:length", locale, value, status, source }
+LocalizedQuantityForm { quantity: "q:length", locale, width, features, value, display_name, status, source }
 ```
 
-A form carries a locale, a width, a status and a source. `features` selects among forms for the same identity, locale and width; an absent feature is null and is never silently defaulted to a language's unmarked form. `value` is used with a rendered number; `display_name` is used for a bare label.
+A form carries a locale, a width, a status and a source. `features` selects among forms for the same identity, locale and width; a requested feature must be carried by the form with the same value, and an absent feature is null rather than silently defaulted to a language's unmarked form. A category-specific bare label — the singular used by a denominator — is carried as a display form with the same `plural_category` feature. `value` is used with a rendered number; `display_name` is used for a bare label.
 
 === Relationship to UnitsDB names
 
 UnitsDB names are lexical strings for the languages UnitsDB curates. A `display_name` in one of those languages SHOULD be sourced from a UnitsDB name rather than re-declared; the provider records `corpus: unitsdb, lang`. A numeric context needs a plural or case pattern that UnitsDB does not carry; the provider supplies it. A localized short or narrow form that UnitsDB does not carry is supplied by the provider, falling back to the UnitsDB symbol.
 
-UnitsDB's language-tag schema currently permits `xx` and `xx-YY` only. A locale with a script or variant (for example `zh-Hant` or `sr-Latn`) is outside that schema; such forms belong in the provider data, not in a widened lexical-name field unless UnitsDB changes its schema.
+UnitsDB's language-tag schema accepts BCP 47 language tags (a two-to-eight-letter language subtag followed by optional alphanumeric subtags), so script and variant locales such as `zh-Hant` and `sr-Latn` are representable. Lexical coverage is a data question, not a schema limit: UnitsDB carries English for every entity, French for 77 unit entries and 78 quantity entries, and Japanese for the 18 Japanese unit names; every row without a French or Japanese name is recorded with a reason in the UnitsDB name-coverage report. Forms beyond those lexical names — plural patterns, short and narrow widths, composition words — belong to the provider data.

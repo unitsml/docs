@@ -4,7 +4,8 @@ Fallback is ordered and explicit:
 
 . the requested locale, width and features;
 . the parent locale in the provider's locale chain;
-. the UnitsDB symbol for the identity;
+. for a power identity, the base label composed with the locale's power rule;
+. the UnitsDB symbol for the identity (a number is prefixed with the locale's number-unit spacing);
 . the explicit missing state.
 
 An implementation never substitutes an English name for a missing form. A missing form is reported with the identity, locale, width and the last fallback attempted. The fallback in effect for each identity is part of the coverage report.

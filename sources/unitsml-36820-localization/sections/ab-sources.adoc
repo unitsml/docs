@@ -2,8 +2,10 @@
 [appendix]
 == Annex B (informative): source mapping and coverage
 
-A provider that absorbs CLDR maps each CLDR unit identifier to a UnitsDB/UnitsML identity or records a disposition: expression, quantity or scale, not-a-unit, gap or review. The first 234-identifier audit resolved 121 identifiers to expressions, 32 to aliases, 35 to verified UnitsDB gaps, 16 to semantic reviews, 15 to model decisions and 15 to not-units. The verified gaps and the alias decisions are tracked in the UnitsDB register issue.
+A provider that absorbs CLDR maps each CLDR unit identifier to a UnitsDB/UnitsML identity or records a disposition: expression, quantity or scale, not-a-unit, gap or review. The first 234-identifier audit resolved 121 identifiers to expressions and 95 to aliases, with 15 not-units and 3 explicit decisions. The verified gaps were closed in the UnitsDB register, and the alias and decision rationale is recorded with the mapping.
+
+The remaining decisions are deliberate. Beaufort is an ordinal scale rather than a ratio unit and stays outside the unit register. Calendar month and quarter have variable durations and are not fixed units. The dimensionless ratios (percent, permille, permyriad, parts per billion, karat) and the nominal constants (speed of light, standard gravity, g-force, Earth/Solar radius and mass, solar luminosity) are UnitsDB units with exact canonical conversions and CLDR provenance, alongside the international acre and the Julian year used by the light-year and year aliases.
 
 The mapping is a units-domain artifact. It is not part of the identity and it is not stored in the model; a provider records the mapping choice in its provenance.
 
-UnitsDB lexical names are reused where they are sufficient: a bare display label in English or French; a numeric context uses the provider's plural or case pattern. UnitsDB's language-tag schema (`xx` and `xx-YY`) does not cover script or variant locales; those forms stay in provider data unless the UnitsDB schema changes.
+UnitsDB lexical names are reused where they are sufficient: a bare display label in English, French or Japanese; a numeric context uses the provider's plural or case pattern. UnitsDB's language-tag schema accepts BCP 47 tags, including script and variant locales; lexical coverage is reported per entity and language, with a recorded reason for every row that has no French or Japanese name.
