@@ -37,6 +37,10 @@ The series is consumed as mapped in <<tbl-series-map>>.
 |8
 |Conformance
 |1, 2 and all tested parts
+
+|9
+|Localization model
+|2, 3, 4 and 8
 |===
 
-The companion Plurimath series (math model, format interfaces, uncertainty representation, evaluation) references this series at exactly three seams: the unit-expression content language (Part 6), the units semantics (Parts 4 and 5), and the conformance corpora (Part 8).
+The companion Plurimath series (math model, format interfaces, uncertainty representation, evaluation) references this series at exactly four seams: the unit-expression content language (Part 6), the units semantics (Parts 4 and 5), the localization model (Part 9), and the conformance corpora (Part 8).

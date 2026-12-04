@@ -14,6 +14,9 @@ Implementations are licensed to claim conformance as in <<tbl-runtime-classes>>.
 |quantity-conversion
 |CalConnect 36815/5 semantics: resolution, gating, scales, conversion application (Annex B)
 
+|units-localization
+|CalConnect 36820: localized form lookup, composition, fallback and provider interaction; replays the localization corpus
+
 |evaluation
 |Plurimath 4: propagation, adequacy verdict, second-order, MCM, conformity (Annex C)
 

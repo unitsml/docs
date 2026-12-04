@@ -1,0 +1,12 @@
+== Conformance
+
+Conformance class `units-localization` licenses an implementation to claim localized form lookup, composition, fallback and provider interaction as specified here. A claim names the class, the interface version and the corpus version replayed; an implementation never claims a class whose vectors it does not replay.
+
+The corpus is versioned and checksummed (CalConnect 36819). It carries, at minimum:
+
+- form vectors: identity × locale × width × features → expected form or fallback;
+- composition vectors: expression × locale → expected composition or error;
+- fallback vectors: missing forms → expected parent/symbol/missing outcome;
+- provider vectors: operation × input → expected data or error.
+
+Annex A gives representative vectors. The reference implementation and parity runtimes replay the same corpus byte-identically.
