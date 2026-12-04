@@ -12,6 +12,6 @@ CompositionRules {
 }
 ```
 
-Composition is deterministic: given an identity, locale, width and features, it produces one output. A whole-expression form takes precedence over composition of atoms. A missing rule is an error naming the rule and the expression; an implementation never composes from English punctuation.
+Composition is deterministic: given an identity, locale, width and features, it produces one output. A whole-expression form takes precedence over composition of atoms. A numerator uses the bare display label; a denominator uses the singular category label when the corpus carries one, so `meter / second` composes to `meters per second` and not `meters per seconds`. A missing rule is an error naming the rule and the expression; an implementation never composes from English punctuation.
 
 The number is not part of composition. The caller supplies the rendered number and its plural category; the composer selects the form and substitutes `{0}`. Number rendering (decimal sign, group separator, digits) is CalConnect 36813 and the Plurimath series.

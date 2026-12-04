@@ -11,4 +11,6 @@ localized_quantity_forms(quantity, locale)      -> [LocalizedQuantityForm, ...]
 
 The provider does not define the form types, the selection or the composition rules. A provider error names the operation and the missing data; it is not a silent empty result. Number symbols and number rendering are outside this interface.
 
+The four reference runtimes — Ruby, TypeScript, Python and Rust — implement this interface and replay the same corpus. `plural_category` is delegated to the host's plural engine: the corpus carries forms, not plural rules.
+
 The interface is versioned. A consumer states the interface version and the provider corpus version in its conformance claim.
