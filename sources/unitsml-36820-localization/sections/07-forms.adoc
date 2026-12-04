@@ -1,0 +1,24 @@
+== Localized forms
+
+```
+LocalizedUnitForm {
+  identity:     UnitIdentity
+  locale:       BCP-47
+  width:        long | short | narrow
+  features:     { plural_category?, case?, gender?, definiteness? }
+  value:        string | nil      # pattern with {0}
+  display_name: string | nil      # bare label
+  status:       verified | imported | draft | missing
+  source:       { corpus, release, id, pattern } | { corpus: unitsdb, lang } | manual
+}
+
+LocalizedQuantityForm { quantity: "q:length", locale, value, status, source }
+```
+
+A form carries a locale, a width, a status and a source. `features` selects among forms for the same identity, locale and width; an absent feature is null and is never silently defaulted to a language's unmarked form. `value` is used with a rendered number; `display_name` is used for a bare label.
+
+=== Relationship to UnitsDB names
+
+UnitsDB names are lexical strings for the languages UnitsDB curates. A `display_name` in one of those languages SHOULD be sourced from a UnitsDB name rather than re-declared; the provider records `corpus: unitsdb, lang`. A numeric context needs a plural or case pattern that UnitsDB does not carry; the provider supplies it. A localized short or narrow form that UnitsDB does not carry is supplied by the provider, falling back to the UnitsDB symbol.
+
+UnitsDB's language-tag schema currently permits `xx` and `xx-YY` only. A locale with a script or variant (for example `zh-Hant` or `sr-Latn`) is outside that schema; such forms belong in the provider data, not in a widened lexical-name field unless UnitsDB changes its schema.

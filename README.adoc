@@ -31,6 +31,9 @@ Methods for incorporating UnitsML into other markup languages
 UnitsML subset specification for embedding into UBL NDR::
 Specification for UnitsML in the context of Universal Business Language Naming and Design Rules
 
+UnitsML localization model::
+The model for localized unit and quantity forms, composition, fallback, and provider data
+
 
 == Structure
 
@@ -48,6 +51,9 @@ Documentation on incorporating UnitsML into other markup languages
 
 `sources/unitsml-ubl-ndr-subset/`:::
 UnitsML UBL NDR subset specification
+
+`sources/unitsml-36820-localization/`:::
+UnitsML localization model specification
 
 `_site/`:: Generated documentation in multiple formats (HTML, PDF, XML, etc.)
 

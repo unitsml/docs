@@ -1,0 +1,22 @@
+== Model overview
+
+The model has four layers, with no overlap:
+
+[cols="1,3",options="header"]
+|===
+|Layer |Responsibility
+
+|UnitsDB (CalConnect 36814)
+|identity, symbols, lexical names (en/fr), conversion
+
+|Units-locale (this part)
+|form schema, composition rules, fallback policy, provider interface, provenance and conformance
+
+|Provider implementations
+|locale data: forms, plural categories, locale chains; any implementation
+
+|Consumers
+|selection and rendering; number rendering belongs to the numeric/Plurimath model
+|===
+
+The model is source-agnostic and provider-agnostic. A provider's source identifiers, storage layout and release cadence are outside the model. A consumer's output format is outside the model. The model fixes the identity, the form fields, the composition semantics, the fallback order and the provider interface.

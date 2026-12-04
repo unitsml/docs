@@ -1,0 +1,13 @@
+== Scope
+
+This document specifies:
+
+- the identity binding of localized forms to UnitsDB/UnitsML identities;
+- the fields of a localized form: locale, width, grammatical features, pattern or display name, status and provenance;
+- composition rules for products, quotients and powers;
+- the fallback policy from a locale to its parent, to the symbol, and to an explicit missing state;
+- the locale-data provider interface;
+- provenance, versioning and coverage reporting;
+- the `units-localization` conformance class and its corpus.
+
+This document does not specify unit identity, symbols, conversions or quantity semantics (CalConnect 36814, 36815, 36816); number rendering (CalConnect 36813 and the Plurimath series); or the storage layout of any particular source corpus.

@@ -1,0 +1,9 @@
+== Conventions
+
+Locale tags are BCP 47 language tags. Unit references use the UnitsDB identifiers `u:`, `p:` and `q:`; an expression is written as a product (`·`), quotient (`/`) and power (`^`) over those references.
+
+A form's `value` is a pattern containing exactly one `{0}` placeholder for the rendered number. A `display_name` is a bare label with no placeholder. A form carries a value, a display name, or both; a form with neither is invalid.
+
+The model is serialized as JSON (Annex C). Field names and the status vocabulary are normative; the machine-readable schema is maintained with the reference implementation.
+
+Statements are declarative. Requirement strength comes from precision and from the corpus vectors (CalConnect 36819). Errors name the missing identity, locale, width or feature; an implementation never substitutes an English string for a missing form.

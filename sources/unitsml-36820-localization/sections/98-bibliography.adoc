@@ -1,0 +1,7 @@
+[bibliography]
+== Bibliography
+
+* [[[cldr,Unicode CLDR]]], Unicode Common Locale Data Repository — unit display names and plural patterns (a source corpus, not the model)
+* [[[unitsdb,UnitsDB]]], unitsml/unitsdb — identity, symbols and lexical names
+* [[[plurimath,Plurimath]]], number rendering and the companion math-model series
+* [[[iso80000,ISO 80000-1:2022]]], Quantities and units — General

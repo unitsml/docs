@@ -1,0 +1,32 @@
+[[annex-serialization]]
+[appendix]
+== Annex C (informative): JSON serialization
+
+[source,json]
+----
+{
+  "identity": { "unit": "u:meter", "prefix": "p:kilo", "power": 1 },
+  "locale": "fr",
+  "width": "long",
+  "features": { "plural_category": "other" },
+  "value": "{0} kilomètres",
+  "display_name": "kilomètres",
+  "status": "verified",
+  "source": { "corpus": "cldr", "release": "49.0.0", "id": "length-kilometer", "pattern": "unitPattern-count-other" }
+}
+----
+
+A quantity form:
+
+[source,json]
+----
+{
+  "quantity": "q:length",
+  "locale": "fr",
+  "value": "longueur",
+  "status": "imported",
+  "source": { "corpus": "unitsdb", "lang": "fr" }
+}
+----
+
+The machine-readable JSON Schema and the conformance corpus are maintained with the reference implementation; this annex is illustrative.

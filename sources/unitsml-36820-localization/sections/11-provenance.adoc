@@ -1,0 +1,7 @@
+== Provenance, versioning and coverage
+
+Every form records its source: a corpus release and identifier (for example CLDR release and unit id), a UnitsDB language and name, or `manual`. A form's status records whether it is verified, imported, draft or missing.
+
+The model pins and records the provider corpus version and the UnitsDB data version. CLDR-derived data carries the Unicode License v3 attribution; the license text is distributed with the data.
+
+A generated coverage report accounts for every identity and locale: verified, imported and missing forms; the fallback in effect; and the UnitsDB lexical-name coverage (units: 380/380 English, 44 French; quantities: 200/200 English, 78 French; prefixes, currencies, dimensions, scales and unit systems English-only). The report is generated from the package, never hand-maintained.
