@@ -1,0 +1,55 @@
+= UnitsML localization model
+:docnumber: 36820
+:edition: 1
+:ref-docnumber: CC 36820:2026(E)
+:copyright-year: 2026
+:revdate: 2026-12-04
+:language: en
+:script: Latn
+:title: UnitsML specifications -- Localization model
+:title-fr: Spécifications UnitsML -- Modèle de localisation
+:doctype: standard
+:status: draft-standard
+:committee: CalConnect
+:committee-type: technical
+:mn-document-class: ribose
+:docfile: document.adoc
+:mn-output-extensions: xml,html,doc
+:local-cache:
+:data-uri-image:
+
+include::sections/00-foreword.adoc[]
+
+include::sections/00-introduction.adoc[]
+
+include::sections/01-scope.adoc[]
+
+include::sections/02-normrefs.adoc[]
+
+include::sections/03-terms.adoc[]
+
+include::sections/04-conventions.adoc[]
+
+include::sections/05-model.adoc[]
+
+include::sections/06-identities.adoc[]
+
+include::sections/07-forms.adoc[]
+
+include::sections/08-composition.adoc[]
+
+include::sections/09-fallback.adoc[]
+
+include::sections/10-provider.adoc[]
+
+include::sections/11-provenance.adoc[]
+
+include::sections/12-conformance.adoc[]
+
+include::sections/aa-examples.adoc[]
+
+include::sections/ab-sources.adoc[]
+
+include::sections/ac-serialization.adoc[]
+
+include::sections/98-bibliography.adoc[]

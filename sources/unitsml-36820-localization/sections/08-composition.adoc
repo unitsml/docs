@@ -1,0 +1,17 @@
+== Composition
+
+A composition rule is selected by locale and applies to an expression that has no whole-expression form:
+
+```
+CompositionRules {
+  locale
+  product:  { separator: " " | "·" | "", order }
+  quotient: { pattern: "{0} per {1}", order: numerator_first | denominator_first }
+  power:    { "2": "square {0}" | "{0}²", "3": "cubic {0}" | "{0}³", "n": ... }
+  number_unit_space, denominator_pluralization, grouping, parentheses
+}
+```
+
+Composition is deterministic: given an identity, locale, width and features, it produces one output. A whole-expression form takes precedence over composition of atoms. A missing rule is an error naming the rule and the expression; an implementation never composes from English punctuation.
+
+The number is not part of composition. The caller supplies the rendered number and its plural category; the composer selects the form and substitutes `{0}`. Number rendering (decimal sign, group separator, digits) is CalConnect 36813 and the Plurimath series.

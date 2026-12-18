@@ -1,0 +1,9 @@
+[bibliography]
+== Normative references
+
+* [[[unitsml-36813,nofetch(CalConnect 36813)]], numeric and serialization contract
+* [[[unitsml-36814,nofetch(CalConnect 36814)]], UnitsDB register
+* [[[unitsml-36815,nofetch(CalConnect 36815)]], units model
+* [[[unitsml-36819,nofetch(CalConnect 36819)]], conformance
+* [[[bcp47,IETF BCP 47]]], Tags for Identifying Languages (RFC 5646)
+* [[[uts35,Unicode UTS #35]]], Unicode Locale Data Markup Language — plural categories

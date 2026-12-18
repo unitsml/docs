@@ -1,0 +1,7 @@
+== Introduction
+
+A unit has one model identity and many presentations. `u:meter` is the same unit in a French sentence, an Arabic label, and a Japanese accessibility string; only the localized form changes. Putting that presentation into the unit identity makes the identity locale-dependent; putting it into a string catalogue without a model makes the grammar disappear. This part keeps the identity in UnitsDB and defines the presentation layer separately.
+
+UnitsDB already carries lexical names: 380 units have names (519 English entries, 44 French), 200 quantities have names (227 English, 78 French), while prefixes, currencies, dimensions, scales and unit systems are English-only. Those names are lexical strings. They do not carry plural category, case, width, composition or fallback. This part adds exactly that layer and reuses the lexical names where they are sufficient.
+
+The model is source-agnostic. A provider may be backed by CLDR, ICU, a curated corpus, or an application-specific data set. No source identifier (such as a CLDR unit id) is ever an identity; source identifiers are provenance. The model does not depend on a particular provider or consumer.

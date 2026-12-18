@@ -1,0 +1,16 @@
+== Identities
+
+A localized form is bound to exactly one identity:
+
+```
+UnitIdentity = UnitRef | Expression
+UnitRef      = { unit: "u:meter", prefix: "p:kilo" | nil, power: rational }
+Expression   = { numerator: [Term], denominator: [Term] }
+Term         = UnitRef | Expression
+```
+
+A `UnitRef` names a UnitsDB unit, an optional prefix and a rational power. An `Expression` is a quotient of products of terms; nesting is permitted. A quantity form is bound to a `q:` identifier.
+
+Source identifiers are provenance, never identity. A form may record the CLDR id, pattern key or other source reference that produced it; the form's identity remains the UnitsDB/UnitsML identity.
+
+An identity has one canonical serialization: terms sorted by unit identifier, powers normalized, no duplicate term with conflicting powers. A provider that maps one source identifier to several identities records the mapping choice explicitly; it does not emit an ambiguous form.

@@ -1,0 +1,18 @@
+[[annex-examples]]
+[appendix]
+== Annex A (informative): examples
+
+[example]
+*Bare label.* `p:kilo·u:meter`, locale `fr`, width `long`, no number: `display_name` = "kilomètres".
+
+[example]
+*Plural patterns.* `p:kilo·u:meter`, locale `fr`, width `long`: `one` → "{0} kilomètre"; `other` → "{0} kilomètres".
+
+[example]
+*Case-conditioned plural.* `p:kilo·u:meter`, locale `ru`, width `long`: `one` (21) → "{0} километр"; `few` (2) → "{0} километра"; `many` (5) → "{0} километров".
+
+[example]
+*Composition.* `p:kilo·u:meter / u:hour`, locale `en`, width `long`: "kilometers per hour" (composed when no whole-expression form exists).
+
+[example]
+*Fallback.* A form missing in `fr-CA` resolves to `fr`; a form missing in `fr` resolves to the UnitsDB symbol; a missing symbol is an explicit error, never an English name.

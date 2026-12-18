@@ -1,0 +1,3 @@
+== Foreword
+
+This part defines the localization model: how unit identities bind to localized forms, how forms are composed and selected, how fallback is resolved, and how a locale-data provider supplies data. It consumes Parts 2, 3, 4 and 8; it does not define unit identity, conversion, or number rendering.

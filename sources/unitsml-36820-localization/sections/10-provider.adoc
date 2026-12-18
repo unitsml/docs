@@ -1,0 +1,14 @@
+== Provider interface
+
+A provider supplies data only; selection and composition belong to the consumer:
+
+```
+plural_category(number, locale, type)          -> category
+locale_chain(locale)                            -> [locale, ...]
+localized_unit_forms(identity, locale, width)   -> [LocalizedUnitForm, ...]
+localized_quantity_forms(quantity, locale)      -> [LocalizedQuantityForm, ...]
+```
+
+The provider does not define the form types, the selection or the composition rules. A provider error names the operation and the missing data; it is not a silent empty result. Number symbols and number rendering are outside this interface.
+
+The interface is versioned. A consumer states the interface version and the provider corpus version in its conformance claim.
