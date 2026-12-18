@@ -7,4 +7,4 @@
 
 * [[[RFC_5234,IETF RFC 5234]]], _Augmented BNF for Syntax Specifications: ABNF_
 
-* UnitsML, _Units Markup Language Specification_
+* [[[unitsml-spec,UnitsML]]], _Units Markup Language Specification_
