@@ -1,7 +1,6 @@
 source "https://rubygems.org"
 
-gem "lutaml", "~> 0.10", ">= 0.10.12"
-gem "lutaml-model", "~> 0.8.4"
+gem "lutaml", "~> 0.12.20"
 gem "metanorma"
 gem "metanorma-cli"
 gem "metanorma-plugin-lutaml", "~> 0.7", ">= 0.7.55"
