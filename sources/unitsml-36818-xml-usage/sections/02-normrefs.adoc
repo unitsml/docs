@@ -5,5 +5,5 @@
 * [[[unitsml-36814,nofetch(CalConnect 36814)]], unitsdb
 * [[[unitsml-36815,nofetch(CalConnect 36815)]], units model
 * [[[unitsml-36816,nofetch(CalConnect 36816)]], conversions
-* [[[xsd-spec,nofetch(generated XSD specification)]]] (base document)
-* [[[unitsml-xsd,nofetch(UnitsML Schema v1.0.0)]]], the CalConnect UnitsML XML schema, sha256 a0573cf1e0977bf8584a3a62..., https://github.com/unitsml/schemas/releases/tag/v1.0.0
+* [[[xsd-spec,nofetch(UnitsML XML schema specification)]]], generated from the UnitsML Schema v1.0.0 XSD, https://github.com/unitsml/schemas/releases/tag/v1.0.0 (base document)
+* [[[unitsml-xsd,nofetch(UnitsML Schema v1.0.0)]]], the CalConnect UnitsML XML schema, sha256 a0573cf1e0977bf8584a3a62cb6ffd822fd647481b65f7e5b1f161813d0321b0, https://github.com/unitsml/schemas/releases/tag/v1.0.0

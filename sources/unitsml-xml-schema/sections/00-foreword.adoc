@@ -21,11 +21,9 @@ held responsible for identifying any or all such patent rights. Details
 of any patent rights identified during the development of the document
 will be provided in the Introduction.
 
-////
-// TODO: re-enable when we finish the IPR policy
-and/or on the CalConnect list of patent
-declarations received (see www.calconnect.com/patents).
-////
+This document is developed under the CalConnect Intellectual Property
+Rights Policy
+(https://www.calconnect.org/about/policies/intellectual-property-rights-policy/).
 
 Any trade name used in this document is information given for the
 convenience of users and does not constitute an endorsement.
