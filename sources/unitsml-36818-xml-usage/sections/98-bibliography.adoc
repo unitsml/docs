@@ -1,4 +1,4 @@
 [bibliography]
 == Bibliography
 
-* [[[docs-pr9,nofetch(unitsml/docs PR #9)]]] (base document); unitsml/unitsml-ruby#92; unitsml/unitsdb#139 (reading-rule provenance)
+* [[[docs-pr9,nofetch(UnitsML XML schema specification)]]], UnitsML XML schema specification, generated from the UnitsML Schema v1.0.0 XSD, https://github.com/unitsml/schemas/releases/tag/v1.0.0 (base document); unitsml/unitsml-ruby#92; unitsml/unitsdb#139 (reading-rule provenance)

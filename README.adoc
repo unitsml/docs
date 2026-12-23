@@ -55,6 +55,9 @@ UnitsML UBL NDR subset specification
 `sources/unitsml-36820-localization/`:::
 UnitsML localization model specification
 
+`design/tech-specs/`:::
+Design record for the specification series (drafts; the landed `sources/` documents are authoritative)
+
 `_site/`:: Generated documentation in multiple formats (HTML, PDF, XML, etc.)
 
 == Building the documentation

@@ -39,7 +39,7 @@
 [.preface]
 == Status
 
-This http://www.oasis-open.org/committees/process.php#dWorkingDraft[Working Draft] (WD) has been produced by one or more TC Members; it has not yet been voted on by the TC or http://www.oasis-open.org/committees/process.php#committeeDraft[approved] as a Committee Draft (Committee Specification Draft or a Committee Note Draft). The OASIS document http://www.oasis-open.org/committees/process.php#standApprovProcess[Approval Process] begins officially with a TC vote to approve a WD as a Committee Draft. A TC may approve a Working Draft, revise it, and re-approve it any number of times as a Committee Draft.
+UnitsML is specified and maintained by the CalConnect Units technical committee (TC UNITS). This document is the 1.0 edition of the UnitsML Guidelines; the current UnitsML specification series is published at https://github.com/unitsml/docs.
 
 == Introduction
 
@@ -99,7 +99,7 @@ There is one common usage of expressing the relationship between quantities and 
 
 Units Markup Language (UnitsML, <<UNITSML>>) is a markup language for encoding scientific units of measure in XML. The language development was initially started as a project at the National Institute of Standards and Technology, where further accompanying components keep being developed until today (a database containing detailed information on SI (International System of Units (Système International d'Unités)) and
 
-non-SI scientific units of measure, and tools to facilitate the incorporation of UnitsML into other markup languages). The language development process has switched over to the Organization for the Advancement of Structured Information Standards (OASIS) in June 2006 – cf. <<dev_process>>.
+non-SI scientific units of measure, and tools to facilitate the incorporation of UnitsML into other markup languages). The language development process moved to the Organization for the Advancement of Structured Information Standards (OASIS) in June 2006 and is now carried out by the CalConnect Units technical committee – cf. <<dev_process>>.
 
 The availability of a markup language for units allows for the unambiguous storage, exchange, and processing of numerical data, thus facilitating the collaboration and sharing of information over the Internet. It is anticipated that UnitsML will be used by the developers of other markup languages to address the needs of specific communities (e.g. mathematics, chemistry, materials science, business/commerce, etc.). Use of UnitsML in other markup languages will reduce duplication of effort and improve compatibility among specifications that represent numerical data.
 
@@ -110,7 +110,7 @@ SI units can be represented through the use of base units (e.g., meter, second),
 [[dev_process]]
 === Development Process of UnitsML
 
-UnitsML has been developed within a technical committee (<<UNITSML>>) of the Organization for the Advancement of Structured Information Standards (OASIS) and will be released as a standard to the public after the due feedback rounds and running through the OASIS-internal processes. Due to the bylaws of the OASIS, there must not and cannot be patents pending or otherwise impeding the usage or further development of the standard itself.
+UnitsML was developed within the OASIS UnitsML technical committee (<<UNITSML>>) and is now developed by the CalConnect Units technical committee (TC UNITS). The development and publication of the UnitsML specifications follow the CalConnect Directives and the CalConnect Intellectual Property Rights Policy (https://www.calconnect.org/about/policies/intellectual-property-rights-policy/).
 
 [bibliography]
 === References
@@ -149,7 +149,7 @@ The UnitsML language was designed to be embeddable into other markup languages t
 
 UnitsML supports robust description of units, items, quantities, dimensions and prefixes. The following sections shall describe the UnitsML language in more detail, starting with a big picture of how UnitsML instance documents are structured, followed by details about each of the critical elements of the language.
 
-The normative reference to UnitsML though is solely the W3C XML Schema, which is published on the homepage of the OASIS technical committee (<<UNITSML>>).
+The normative reference to UnitsML is the UnitsML XML Schema (W3C XML Schema Definition), published by CalConnect at https://github.com/unitsml/schemas/releases/tag/v1.0.0.
 
 === The Big Picture
 
@@ -1153,9 +1153,9 @@ In contrast to using the previous approaches, this approach needs modifications 
 ----
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  stylesheet to strip namespaces from the OASIS UnitsML schema which
+  stylesheet to strip namespaces from the UnitsML schema which
   has a home under:
-   * OASIS: http://www.oasis-open.org/committees/tc_home.php?wg_abbrev=unitsml
+   * UnitsML: https://unitsml.org
    * NIST: http://unitsml.nist.gov
 -->
 <xsl:stylesheet version="1.0"
@@ -1428,7 +1428,7 @@ a|
 * allowing to extend UnitsML
 a|
 * Same as `<include>` above, plus
-* redefinitions depart from OASIS UnitsML
+* redefinitions depart from the published UnitsML schema
 |===
 
 == Acknowledgements
@@ -1452,7 +1452,7 @@ We also gratefully acknowledge the input of former members of the OASIS UnitsML 
 
 === Naming and Design Rules for UnitsML
 
-This chapter delineates the naming and design rules (NDRs) for the Units Markup Language (UnitsML) schema. These rules are applied on top of additional requirements by the OASIS (cf. <<OASIS-NDR>>).
+This chapter delineates the naming and design rules (NDRs) for the Units Markup Language (UnitsML) schema. These rules were originally applied on top of additional requirements by the OASIS (cf. <<OASIS-NDR>>) and are retained as historical context for the v1.0 schema. The current normative schema is the CalConnect UnitsML XML Schema v1.0.0 (https://github.com/unitsml/schemas/releases/tag/v1.0.0), which uses the namespace `https://schema.unitsml.org/unitsml/1.0`.
 
 *[EX1]* Paragraphs marked like this one dene a Naming and Design Rule which is or was applied to the UnitsML schema. Names consisting of all upper case letters refer to the according entry from the OASIS
 
@@ -1479,7 +1479,7 @@ These schema structure issues must be addressed to provide a concise look and fe
 <!-- ======= XML Declaration======== -->
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- ===== Copyright Notice ===== -->
-Required OASIS full copyright notice.
+Required CalConnect copyright notice.
 <!-- == xsd:schema Element With Namespaces Declarations == -->
 xsd:schema element to include version attribute and
 namespace declarations in the following order:
@@ -1578,7 +1578,7 @@ Acronyms and abbreviations affect semantic interoperability and, as such, are to
 
 *[GNR4]* UnitsML XML element, attribute, and simple and complex type names MUST NOT use acronyms, abbreviations, or other word truncations, except those in the list of exceptions published in section B.11.
 
-The UnitsML standard does not desire a proliferation of acronyms and abbreviations. Section B.11 is an exception list and will be tightly controlled by the OASIS UnitsML technical committee. Additions will only occur after careful scrutiny to include assurance that such addition is critically necessary, that acronyms and abbreviations have not already been declared in another UnitsML document, and that such an addition will not create semantic ambiguity of any kind.
+The UnitsML standard does not desire a proliferation of acronyms and abbreviations. Section B.11 is an exception list and will be tightly controlled by the CalConnect Units technical committee. Additions will only occur after careful scrutiny to include assurance that such addition is critically necessary, that acronyms and abbreviations have not already been declared in another UnitsML document, and that such an addition will not create semantic ambiguity of any kind.
 
 *[GNR5]* Acronyms and abbreviations MUST only be added to the UnitsML approved acronym and abbreviation list after careful consideration for maximum understanding and reuse.
 
