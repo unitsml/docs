@@ -20,7 +20,7 @@ L2  Engines:
       PARG: parsanol-ruby · parsanol-rs · parsanol-ts (wasm) · parsanol-python
             + parsanol-codegen (PARG → Rust source, the compiled frontier)
       XML:  moxml interface (frozen cross-language contract)
-            Ruby: Nokogiri/Oga/Ox/leptris · TS: leptris-wasm + DOM/xmldom
+            Ruby: Nokogiri/Ox/leptris · TS: leptris-wasm + DOM/xmldom
             Rust: leptris-rs (+ quick-xml)
       Data: yeptris (YAML/JSON) · teptris (TOML)
 L1  ARTIFACTS (checksummed, versioned — the cross-language contract):
@@ -47,7 +47,6 @@ L0  Sources: .parg grammars · unitsdb YAML · vocabulary registry · LML
 - **lutaml-model LML**: LML-as-schema codegen = yes — the Ruby-scope portable declaration form and plan schema landed (lutaml-model#1033, closed); lutaml-model itself as a wasm runtime = no (generated native code replaces it). The Rust realization is in lutaml-rs (lutaml-rs#31, #33, #37 closed); the TypeScript realization remains open (re-homed to the TS lane).
 - **Evaluator**: canonical Rust core (plurimath#523, closed); exact-decimal contract — Ruby `Rational` ↔ TS BigInt rationals ↔ Rust rationals, decimal strings on every boundary, IEEE-754 never crosses.
 - **moxml/leptris**: moxml interface as the contract, realized by moxml-ts (in use in unitsml-ts) and moxml-rs (in use in lutaml-rs), over leptris-wasm/leptris-rs (leptris-rs to follow teptris-rs).
-- **Opal**: not part of this architecture (archived).
 
 ### 4.2 Future / open decisions
 
