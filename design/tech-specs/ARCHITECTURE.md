@@ -13,14 +13,14 @@ L5  Applications: Metanorma pipelines, DCC/calibration, evaluator services
 L4  Domain libraries (corpora-verified byte-identical):
       plurimath-ruby/-ts/-rs      unitsml-ruby/-ts/-rs
       evaluator core: canonical Rust crate → wasm npm + FFI platform gems
-L3  Generated model layer — lutaml-model LML schemas (#1033):
+L3  Generated model layer — lutaml LML schemas (#1033):
       AST · Uncertainty · Formula/Unit/Conversions · Quantity · evaluator JSON
       ──codegen──▶ Ruby classes · TS types+runtime · Rust structs+serde
 L2  Engines:
       PARG: parsanol-ruby · parsanol-rs · parsanol-ts (wasm) · parsanol-python
             + parsanol-codegen (PARG → Rust source, the compiled frontier)
       XML:  moxml interface (frozen cross-language contract)
-            Ruby: Nokogiri/Oga/Ox/leptris · TS: leptris-wasm + DOM/xmldom
+            Ruby: moxml (Nokogiri, Leptris) · TS: leptris-wasm + DOM/xmldom
             Rust: leptris-rs (+ quick-xml)
       Data: yeptris (YAML/JSON) · teptris (TOML)
 L1  ARTIFACTS (checksummed, versioned — the cross-language contract):
@@ -34,7 +34,7 @@ L0  Sources: .parg grammars · unitsdb YAML · vocabulary registry · LML
 | Component | Strategy | Why |
 |---|---|---|
 | PARG engines | per-language interpreters (all exist today) | artifacts are simple to interpret; parsing is DX-hot; corpora enforce identity |
-| Model layer | LML codegen into all three languages (lutaml-model#1033): Ruby-scope portable declarations delivered; Rust realization in lutaml-rs; TypeScript realization open | generated code has zero drift; codegen-first, never runtime ports |
+| Model layer | LML codegen into all three languages (lutaml#1033): Ruby-scope portable declarations delivered; Rust realization in lutaml-rs; TypeScript realization open | generated code has zero drift; codegen-first, never runtime ports |
 | Renderers | per-language, render-oracle frozen | output shaping is DX-sensitive |
 | Evaluator (rationals, t-quantiles, pinned Wichmann–Hill MCM, LPU+GUF₂) | **one canonical Rust core** → wasm npm + FFI gems; pure Ruby/TS engines as replay oracles | the determinism-critical surface is written once (the leptris house pattern) |
 | unitsdb data | dataset artifact + generated typed loaders | data, not logic |
@@ -44,15 +44,14 @@ L0  Sources: .parg grammars · unitsdb YAML · vocabulary registry · LML
 
 ### 4.1 Implemented / landed (verified 2026-12-23)
 
-- **lutaml-model LML**: LML-as-schema codegen = yes — the Ruby-scope portable declaration form and plan schema landed (lutaml-model#1033, closed); lutaml-model itself as a wasm runtime = no (generated native code replaces it). The Rust realization is in lutaml-rs (lutaml-rs#31, #33, #37 closed); the TypeScript realization remains open (re-homed to the TS lane).
+- **lutaml LML**: LML-as-schema codegen = yes — the Ruby-scope portable declaration form and plan schema landed (lutaml#1033, closed); lutaml itself as a wasm runtime = no (generated native code replaces it). The Rust realization is in lutaml-rs (lutaml-rs#31, #33, #37 closed); the TypeScript realization remains open (re-homed to the TS lane).
 - **Evaluator**: canonical Rust core (plurimath#523, closed); exact-decimal contract — Ruby `Rational` ↔ TS BigInt rationals ↔ Rust rationals, decimal strings on every boundary, IEEE-754 never crosses.
 - **moxml/leptris**: moxml interface as the contract, realized by moxml-ts (in use in unitsml-ts) and moxml-rs (in use in lutaml-rs), over leptris-wasm/leptris-rs (leptris-rs to follow teptris-rs).
-- **Opal**: not part of this architecture (archived).
 
 ### 4.2 Future / open decisions
 
 - **UnitsML 2.0 logical model artifact**: no concrete logical model artifact exists in `unitsml/docs/sources` as of 2026-12-23. This is an explicit follow-up before any 2.0 schema work; tracked by unitsml/docs#28 (Phase 2 specification parts) and unitsml/schemas#15 (roadmap). Do not duplicate those issues.
-- **LML TypeScript realization**: open (re-homed from lutaml-model#1033 to the TS lane on the lutaml roadmap).
+- **LML TypeScript realization**: open (re-homed from lutaml#1033 to the TS lane on the lutaml roadmap).
 - **Cross-language lanes**: the S7 items whose source issues are closed are landed; `parsanol-rs` replay, evaluator wasm/FFI packaging and `leptris-rs` are to be confirmed per repo before being marked done.
 
 ## 5. The Ruby-first graph
@@ -62,7 +61,7 @@ S1 DATA        unitsdb#130 canonical conversions · #134 IEC 62720 · #135 prima
 S2 ALGEBRA     unitsml-ruby#92 <Conversions> + Abs/Diff + scales · #94 primary rendering          (closed)      (needs S1)
 S3 SYNTAX      amath#16 registry v2 + pma grammar → amath#17 dialect-L restriction (after #16)     (closed)
                amath#13 exponent → plurimath#524 surface extensions                                 (closed)      (parallel)
-S4 MODELS      lutaml-model#1033 Phase 1 (LML exporter) → pilots: mml; UnitsML Unit/Conversions + Uncertainty  (closed, Ruby scope)
+S4 MODELS      lutaml#1033 Phase 1 (LML exporter) → pilots: mml; UnitsML Unit/Conversions + Uncertainty  (closed, Ruby scope)
                moxml interface freeze (moxml team)                                                 (parallel; moxml-ts/moxml-rs in use)
 S5 EVALUATOR   plurimath#523 semantics · #527 H.1.7 derivation → vectors                           (closed)      (needs S2+S3+S1)
 S6 CONFORMANCE unitsml-testsuite#1 — Ruby generates; corpora frozen per stage                      (closed)
@@ -76,5 +75,5 @@ Umbrella: unitsml/unitsml-ruby#95 (closed). Specs: plurimath#525 (closed), units
 ## 6. Follow-ups (verified 2026-12-23)
 
 - **UnitsML 2.0 logical model artifact** — not yet produced (no artifact in `unitsml/docs/sources`). Tracked in unitsml/docs#28 and unitsml/schemas#15; this ledger does not duplicate them.
-- **LML TypeScript realization** — open; re-homed from lutaml-model#1033 to the TS lane.
+- **LML TypeScript realization** — open; re-homed from lutaml#1033 to the TS lane.
 - **Remaining cross-language lanes** — parsanol-rs replay lane, evaluator wasm/FFI packaging, leptris-rs: confirm status in their repos.

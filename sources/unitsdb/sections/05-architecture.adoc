@@ -9,7 +9,7 @@ data models are implemented as YAML files, with each file focusing on a specific
 aspect of the measurement system.
 
 This section describes the overall architecture, the relationships between
-different entities, and how the lutaml-model language is used to define the data
+different entities, and how LutaML is used to define the data
 models.
 
 === File organization
@@ -32,7 +32,7 @@ Contains definitions of unit prefixes (kilo, milli, mega, etc.)
 `unit_systems.yaml`::
 Contains definitions of unit systems (SI, non-SI) and their categories
 
-Each file contains entries that follow a consistent model structure as defined using the lutaml-model language.
+Each file contains entries that follow a consistent model structure as defined using LutaML.
 
 
 === Entity relationships
@@ -131,10 +131,10 @@ These extension points allow UnitsDB to evolve while maintaining backward compat
 
 === Model mapping to YAML
 
-The lutaml-model class definitions are mapped to YAML structures in the database
+The LutaML class definitions are mapped to YAML structures in the database
 files.
 
-For example, the `Unit` class defined in lutaml-model:
+For example, the `Unit` class defined in LutaML:
 
 [source,lutaml]
 ----

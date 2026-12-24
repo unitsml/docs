@@ -11,7 +11,7 @@ Status: implemented. Plurimath embeds UnitsML unit semantics inside math via the
 
 ## 2. Engine
 
-- The parser is the asciiunits PARG artifact (unitsml-ruby ≥ 0.6.10): single engine, no runtime selection, Opal raises `PargLoadError` (no JS path through this gem — TS has its own native runtime, unitsml/unitsml-ts).
+- The parser is the asciiunits PARG artifact (unitsml-ruby ≥ 0.6.10): single engine, no runtime selection; the TypeScript runtime has its own native implementation (unitsml/unitsml-ts).
 
 ## 3. Semantics boundary
 

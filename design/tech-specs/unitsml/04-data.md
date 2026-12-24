@@ -26,7 +26,7 @@ unitsdb data (tag v*) → unitsdb-ruby (submodule pin + version + UNITS_DATA_VER
 ```
 
 - Data and gem versions are independent semvers, linked via `UNITS_DATA_VERSION`.
-- npm package names are **unprefixed and unsuffixed** (`unitsml`, `unitsdb`, `asciiunits`) — archived Opal packages (`@unitsml/*`) are historical only.
+- npm package names are **unprefixed and unsuffixed** (`unitsml`, `unitsdb`, `asciiunits`) — archived legacy packages (`@unitsml/*`) are historical only.
 - Every release lands via PR + owner merge; releases are PATCH bumps unless the owner states otherwise.
 
 ## 5. Validation (CI-enforced)
