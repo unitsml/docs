@@ -1,6 +1,6 @@
 # Data — unitsdb schema, collections, and the release chain
 
-Status (verified 2026-12-23): schema 2.2.0 current; latest data tag v2.2.7. unitsdb is the **single source of truth**; every quantity kind, unit symbol, scale class, and conversion factor in the ecosystem resolves from here — code never hardcodes them.
+Status (verified 2026-12-23): schema 2.2.0 current; latest data tag v2.2.8. unitsdb is the **single source of truth**; every quantity kind, unit symbol, scale class, and conversion factor in the ecosystem resolves from here — code never hardcodes them.
 
 ## 1. Collections
 
