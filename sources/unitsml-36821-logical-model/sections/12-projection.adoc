@@ -1,0 +1,63 @@
+== Projections
+
+This model is the source of its projections. Each projection serializes the entities and relations of Clauses 5–11 and adds no semantics of its own; a constraint stated here is enforced by every projection in its own mechanism.
+
+- *XML Schema 1.1* (unitsml/schemas): the schema document expresses the constraints of this part with XSD 1.1 assertions, alternatives and XPath 2.0, and the element and attribute names of the Elements. The schema is normative for the XML syntax only; where its structure and this part differ, this part governs the model.
+- *RDF and SHACL*: the entities as resources with a JSON-LD context; the quantity taxonomy as class and property relations (L0–L3, `dedicatedTo`, `instantiates`, `characterizes`); provenance mapped to `prov:` terms.
+- *LML declarations*: the model as a language-neutral declaration bundle from which Ruby, TypeScript and Rust model layers are generated.
+- *JSON*: a data serialization of the same entities, with exact decimal and rational text.
+
+=== Change set from UnitsML 1.0
+
+UnitsML 2.0 is a new major version; the change set is breaking by design. <<tbl-changes>> is the compatibility surface: a consumer of a 1.0 model (metanorma CLI flavor, plurimath, primmel, unitsml-ruby, unitsml-ts, unitsdb) upgrades per projection, gated by its own conformance claim.
+
+[[tbl-changes]]
+.Change set from UnitsML 1.0
+[cols="2,1,3",options="header"]
+|===
+|Change |Kind |Clause
+
+|RegulatoryBody entity and `domain` attribute on registry entities and sets
+|new
+|5, 6
+
+|Unbounded sets; set-level `domain` restriction
+|changed
+|6
+
+|Composite identity (domain, key, version), linear version history, timestamps and composite-key references
+|new
+|6
+
+|Root-unit derivation by reference to a Unit (`UnitReference`, `PrefixReference`); a Unit with no root units is a base unit
+|new
+|9
+
+|Symbol content types validated per type; uniqueness by content type and language
+|changed
+|10
+
+|IEC CDD code-list value specialization (IRDI)
+|new
+|10
+
+|Constant entity with real and complex values and `exact`
+|new
+|11
+
+|Digital signature on the document root
+|new
+|5
+
+|`scale` enumeration replaced by a reference to the UnitsDB scales registry
+|changed
+|7
+
+|Quantity taxonomy L0–L3, dedicated quantities and entity kinds
+|new
+|7
+
+|Measured quantity (L3) with uncertainty terms and provenance
+|new
+|8
+|===

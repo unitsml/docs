@@ -1,0 +1,8 @@
+== Conformance
+
+This part is a model specification: it defines no runtime conformance class of its own and no corpus. Its constraints are enforced by every projection of the model:
+
+- the UnitsML 2.0 XML Schema validation, which asserts the identity, history, set-domain, symbol and constant constraints in its own mechanism;
+- the projection tests, which verify that each projection carries the entity set and the constraints of Clauses 5–11.
+
+An implementation claiming a class of CalConnect 36819 acquires no obligation from this part beyond the projection it implements.

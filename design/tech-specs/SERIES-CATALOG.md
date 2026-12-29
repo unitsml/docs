@@ -1,12 +1,12 @@
 # The specification family — series, parts, and bibliography graph
 
-Status: draft v3, 2026-12-23 (v2: 2026-10-30; Part 9 and landed-source references added). Supersedes the flat MSPEC catalog. Style: ISO documents (foreword, introduction, scope, normative references, terms, conventions, clauses, annexes, bibliography), per the established house pattern (see `unitsml/docs` `sources/unitsml-xml-schema/`, generated XSD specification).
+Status: draft v4, 2026-12-29 (v3: 2026-12-23, Part 9 and landed-source references added; v2: 2026-10-30). Supersedes the flat MSPEC catalog. Style: ISO documents (foreword, introduction, scope, normative references, terms, conventions, clauses, annexes, bibliography), per the established house pattern (see `unitsml/docs` `sources/unitsml-xml-schema/`, generated XSD specification).
 
 ## 1. The four series (brand = system)
 
 | Series | Register | Owns | Parts |
 |---|---|---|---|
-| **UnitsML** | unitsml/docs | WHAT: the register, units model, conversions, unit expressions, XML, localization | U1–U9 |
+| **UnitsML** | unitsml/docs | WHAT: the register, units model, conversions, unit expressions, XML, localization | U1–U10 |
 | **asciimath** | plurimath/docs | the legacy math input language: grammar, compatibility, extension channels | A1–A2 |
 | **pma** | plurimath/docs | the new strict input language | M1 |
 | **Plurimath** | plurimath/docs | the central MATH MODEL, its format interfaces, uncertainty representation, evaluation | P1–P4 |
@@ -30,6 +30,7 @@ Dependency direction: asciimath/pma → Plurimath math model → UnitsML semanti
 | U7 | UnitsML XML — usage contract *(base: the generated XSD specification, `unitsml/docs` `sources/unitsml-xml-schema/`; informative annex: measurement-result element proposal)* | U3, U4, U5 | 19, 18-XML, 29 |
 | U8 | Conformance — corpora, vector sets and runtime classes | U1, U2; tested docs informative | 24, 25, 26, 27 |
 | U9 | Localization model — localized forms, composition, fallback, locale-data provider | U2, U3, U4, U8 | — |
+| U10 | UnitsML 2.0 logical model — entity set, composite identity, quantity taxonomy, measurement instantiations, projections | U3, U4, U5 | — |
 
 ### asciimath series
 
@@ -63,6 +64,7 @@ UnitsML series (unitsml/docs)
   U4 Units model(→U3,U2)   U5 Conversions(→U3,U4,U2)         │
   U6 asciiunits(→U3,U1)    U7 XML usage(→U3,U4,U5)  U8 Conformance(→U1,U2)
   U9 Localization(→U2,U3,U4,U8)
+  U10 Logical model(→U3,U4,U5)
                                               ▲ tested docs (informative cites): all
 
 Plurimath family (plurimath/docs)

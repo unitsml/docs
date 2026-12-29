@@ -41,6 +41,10 @@ The series is consumed as mapped in <<tbl-series-map>>.
 |9
 |Localization model
 |2, 3, 4 and 8
+
+|10
+|UnitsML 2.0 logical model
+|3, 4, 5
 |===
 
 The companion Plurimath series (math model, format interfaces, uncertainty representation, evaluation) references this series at exactly four seams: the unit-expression content language (Part 6), the units semantics (Parts 4 and 5), the localization model (Part 9), and the conformance corpora (Part 8).
