@@ -1,7 +1,0 @@
-== Introduction
-
-UnitsML 1.0 carries the structure of a document: sets of Unit, Quantity, Dimension, Prefix and CountedItem entities with names, symbols, root units and conversions. It has no authority model (who published a definition), no version history, a fixed enumeration of root units, a single text form for symbols, and no way to express a measurement.
-
-UnitsML 2.0 is a new major version, breaking by design. It is seeded from the community 2.0 draft (unitsml/schemas#11) and the ISQ-SMART concept system (Pendrill 2024), and from the 1.x series' semantics. It adds the regulatory-body and domain layer, the versioned composite identity, the L0–L3 quantity taxonomy, measured quantities with uncertainty and provenance, derivation by reference to a Unit, content-typed symbols, code lists and constants.
-
-This part is written before the schema so that the schema is a projection of the model, not its source. Every projection — XML Schema 1.1, RDF and SHACL, LML declarations, JSON — serializes the entities and rules of this part and adds no semantics of its own.

@@ -13,7 +13,6 @@ metanorma:
       - sources/unitsml-36818-xml-usage/document.adoc
       - sources/unitsml-36819-conformance/document.adoc
       - sources/unitsml-36820-localization/document.adoc
-      - sources/unitsml-36821-logical-model/document.adoc
       - sources/unitsml-xml-schema/document.adoc
       - sources/unitsml-urn/document.adoc
       # - sources/unitsml-guide/document.adoc
