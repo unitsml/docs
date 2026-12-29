@@ -1,6 +1,9 @@
 source "https://rubygems.org"
 
-gem "lutaml", "~> 0.12.20"
+# lutaml 0.12.58 loads its bundled model engine with require_relative, which
+# collides with the lutaml-model gem still installed by the metanorma 2.5 stack
+# (FormatRegistry.register: unknown keyword: :lml_export); pin until fixed.
+gem "lutaml", "~> 0.12.20", "< 0.12.58"
 gem "metanorma"
 gem "metanorma-cli"
 gem "metanorma-plugin-lutaml", "~> 0.7", ">= 0.7.55"
