@@ -1,0 +1,10 @@
+[bibliography]
+== Bibliography
+
+* [[[schemas-11,nofetch(unitsml/schemas#11)]]], _UnitsML 2.0 community draft proposal_ (y4r9, 2023) — https://github.com/unitsml/schemas/pull/11
+* [[[isq-smart,ISQ-SMART]]], the ISQ-SMART concept system (metanorma/isq-smart) — https://github.com/metanorma/isq-smart
+* [[[unitsdb,UnitsDB]]], unitsml/unitsdb — identity, symbols, identifiers and the scales registry
+* [[[dsi,D-SI]]], D-SI unit syntax — doi:10.5281/zenodo.3522631
+* [[[ucum,UCUM]]], Unified Code for Units of Measure — https://ucum.org/
+* [[[ieccdd,IEC CDD]]], IEC Common Data Dictionary — https://cdd.iec.ch/
+* [[[xsd11,W3C XSD 1.1]]], XML Schema Definition Language (XSD) 1.1 — https://www.w3.org/TR/xmlschema11-1/

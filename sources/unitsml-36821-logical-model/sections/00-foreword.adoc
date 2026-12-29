@@ -1,0 +1,5 @@
+== Foreword
+
+This part defines the UnitsML 2.0 logical model: the entity set, composite identity and version history, the quantity taxonomy, measurement instantiations, derivation, symbols and code lists, and constants. It is the model that the UnitsML 2.0 XML schema and every other projection serialize.
+
+It consumes the register (CalConnect 36814), the units model (CalConnect 36815) and conversions (CalConnect 36816). It precedes the UnitsML 2.0 schema and its parts; it defines no serialization of its own.

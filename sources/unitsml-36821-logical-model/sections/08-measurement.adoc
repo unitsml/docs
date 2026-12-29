@@ -1,0 +1,21 @@
+== Measurement instantiations
+
+A measured quantity (L3) is a measurement instantiation: it states what was measured, with which unit, with what uncertainty, and from where.
+
+Fields:
+
+- *value*: exact decimal or rational text (CalConnect 36813), with the unit;
+- *unit*: a reference to a Unit or an expression over unit references (CalConnect 36817);
+- *quantity*: a reference to a quantity (L1) or dedicated quantity (L2); the absence of a reference leaves kind resolution to CalConnect 36815;
+- *uncertainty*: zero or more uncertainty terms. A term is either a standard uncertainty `u` or an expanded uncertainty `U` with its coverage factor `k` (or coverage probability `p`); a term carries exact text and is a difference quantity;
+- *provenance*: zero or more descriptive records — instrument, procedure, operator and time — each typed and language-tagged for display and mapped to `prov:` terms by the RDF projection.
+
+Rules:
+
+1. An uncertainty term converts factor-only (CalConnect 36815, I4): it is a difference quantity, never converted affinely.
+2. A measured quantity whose unit is on a non-ratio scale and whose value is an absolute carries its absolute/difference type from its provenance (CalConnect 36815, I3); a measured quantity does not introduce a second typing law.
+3. Provenance is descriptive: an absent record is not an error. A record names what is known and omits what is not; no record is invented.
+4. The value is exact text or a fraction; a binary floating-point literal is not a value.
+
+[example]
+*Expected outcome.* A measured quantity of a rod, `1.234 m` with expanded uncertainty `0.010 m` at `k = 2`, whose provenance names a vernier calliper and a time, serializes value, unit, the expanded uncertainty term with its coverage factor, and the provenance records. Converting it to millimetres gives `1234 mm` and an uncertainty of `10 mm` — factor-only, and the coverage factor is unchanged.
