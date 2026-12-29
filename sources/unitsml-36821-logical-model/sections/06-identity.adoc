@@ -1,0 +1,20 @@
+== Identity and version history
+
+Registry entities are identified in two ways, either or both of which a document may carry:
+
+- a document-local `xml:id`, for references within the same document;
+- a composite identity (domain, key, version): `domain` names the regulatory body (the `domainKey` of a RegulatoryBody in the document); `key` is the entity's stable token within the domain; `version` is a positive integer.
+
+A document carrying a composite identity carries all three parts or none: a partial composite identity is invalid. Prefixes carry `domain` and `key` only — prefixes are not versioned.
+
+Rules:
+
+1. *Uniqueness.* Within a document, (domain, key, version) identifies exactly one entity of a given type.
+2. *Linear history.* An entity with `version` > 1 carries one `PreviousVersion` reference to the entity with the same domain and key at version `version` − 1, and that predecessor is present in the document. An entity at version 1 carries no `PreviousVersion`. Branching (two entities naming the same predecessor) is invalid.
+3. *Time order.* When both an entity and its predecessor carry `timeStamp`, the predecessor's timestamp is earlier than the entity's.
+4. *Referencing.* A reference carries either a URL (the 1.x form) or the composite identity (domain, key, version); references by composite identity resolve within the document and are checked.
+5. *Set domain.* A set that carries `domain` has all of its members in that domain.
+6. *Unbounded sets.* A document may carry zero or more sets of each kind, permitting entities to be grouped by domain, edition or kind.
+
+[example]
+*Expected outcome.* A Unit at `(SI, newton, 2)` whose `PreviousVersion` names `(SI, newton, 1)`, with the version-1 entity present in the document, is valid. A version-2 entity with no predecessor in the document, a version-1 entity that carries `PreviousVersion`, or two version-2 entities naming the same version-1 predecessor are each invalid.

@@ -1,0 +1,20 @@
+== Derivation
+
+A Unit derives from root units, from other Units by reference, or is a base unit itself.
+
+A `RootUnits` container carries exactly one of two forms:
+
+- *enumerated*: `EnumeratedRootUnit` terms — a token from the root-unit enumeration, an optional prefix and an optional rational power — and `ExternalRootUnit` terms — a URI identifying a unit outside the enumeration, its source, an optional annotation, prefix and rational power;
+- *by reference*: `UnitReference` terms — a reference to a Unit in the document with an optional rational power — and `PrefixReference` terms — a prefix reference applied to a `UnitReference`.
+
+A rational power is a pair of integers (numerator and denominator, defaulting to 1).
+
+Rules:
+
+1. A Unit with neither `RootUnits` nor a conversion is a base unit in its system.
+2. An `ExternalRootUnit` derives from a Unit by URI; a `UnitReference` derives from a Unit by composite identity. The enumerated list is no longer the only source of roots, because its members carry neither definition nor history.
+3. A derived unit's dimension follows from the dimensions of its root-unit terms (CalConnect 36815). A Unit carries either a `DimensionReference` or a `dimensionURL`, not both.
+4. The conversion entities carried on a Unit (`Float64ConversionFrom` with its affine attributes and `exact` flag, `SpecialConversionFrom`, `WSDLConversionFrom`) are those of CalConnect 36816; this part adds no conversion arithmetic.
+
+[example]
+*Expected outcome.* A unit defined in terms of `UnitReference` to the newton and to the metre with powers 1 and −1 resolves dimensionally to that of the pascal without enumerating a root token. A Unit with an empty content and no conversion is a base unit.

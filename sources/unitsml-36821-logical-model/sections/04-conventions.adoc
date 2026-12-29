@@ -1,0 +1,7 @@
+== Conventions
+
+Statements are declarative. A registry entity is named by its composite identity (domain, key, version) or by a local `xml:id` where a document defines one; a reference uses the same two forms.
+
+Names and display strings are language-tagged (BCP 47). Values are exact decimal or rational text (CalConnect 36813); a binary floating-point literal is never a value of this model.
+
+Constraints stated in this part are the model's constraints: a projection expresses them in its own mechanism and enforces the same set.

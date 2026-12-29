@@ -1,0 +1,21 @@
+== Symbols and code lists
+
+Symbols carry a content type and are validated per type. The content types are: `ASCII`, `Unicode`, `LaTeX`, `HTML`, `MathML`, `SVG`, `D-SI` and `UCUM`.
+
+- `ASCII` content is restricted to Basic Latin.
+- `Unicode`, `LaTeX` and `HTML` carry text (HTML as markup).
+- `MathML` carries a `mathml:math` element or its expressions.
+- `SVG`, `D-SI` and `UCUM` carry their respective content: SVG markup, the D-SI unit syntax (doi:10.5281/zenodo.3522631), and a UCUM expression.
+
+Rules:
+
+1. Within an entity, a content type and language pair carries at most one symbol. `D-SI` and `UCUM` are language independent and carry no language tag.
+2. A textual symbol may carry a language tag; a test asserts uniqueness with respect to the language.
+3. A symbol's content model is the one of its declared type; a symbol whose content does not satisfy it is invalid.
+
+A `CodeListValue` attaches an external code-list entry to a registry entity. The general form carries the code value, the code-list name, its version, a retrieval location, and the organization that maintains it. The IEC Common Data Dictionary form is specialized: it carries the IRDI (the IEC CDD identifier, e.g. `0112/2///62720#UAA000`), an optional revision, and fixed code-list metadata — the code list name `IEC CDD`, the organization `International Electrotechnical Commission`, and its location and organization URIs.
+
+A code-list value is the document-level counterpart of a UnitsDB identifier entry (CalConnect 36814: `nist`, `unitsml`, `ucum`, `si-digital-framework` and `iec-62720`).
+
+[example]
+*Expected outcome.* A unit symbol `Ω` with content type `Unicode` and a `MathML` symbol both attached to one Unit are distinct content types and both valid. An `ASCII` symbol carrying a non-Basic-Latin character is invalid. An IEC CDD code-list value with an IRDI and no code-list name takes the fixed `IEC CDD` metadata and is valid.

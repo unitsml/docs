@@ -1,0 +1,55 @@
+== Terms, definitions and abbreviated terms
+
+regulatory body::
+an organization that publishes a set of definitions for a domain, such as a national metrology institute or a standards body.
+
+domain::
+the key of the regulatory body a registry entity belongs to; part of the entity's identity.
+
+key::
+the identifier of a registry entity within its domain, stable across versions.
+
+version::
+the positive integer edition of a registry entity under one domain and key.
+
+composite identity::
+the triple (domain, key, version) that identifies a registry entity.
+
+version history::
+the sequence of versions of one registry entity, each version naming its predecessor.
+
+timestamp::
+the date-time from which a version is valid.
+
+kind of quantity (L0)::
+the dimension vector; the arithmetic-gating level (CalConnect 36815).
+
+quantity (L1)::
+a named concept of the register with a dimension reference (CalConnect 36815).
+
+dedicated quantity (L2)::
+an L1 quantity bound to an entity kind.
+
+entity kind::
+the kind of thing a dedicated quantity characterizes: particle, body, substance, field, medium, source or system.
+
+measured quantity (L3)::
+a measurement instantiation: a value with a unit, an uncertainty and provenance — the L3 level of CalConnect 36815 with uncertainty and provenance attached.
+
+uncertainty term::
+a standard uncertainty, or an expanded uncertainty with its coverage factor; a difference quantity.
+
+provenance::
+the descriptive record of how a measured quantity was obtained: instrument, procedure, operator, time.
+
+external root unit::
+a root-unit term that derives from a Unit by reference instead of from the enumerated root-unit list.
+
+content type::
+the representation a symbol carries: ASCII, Unicode, LaTeX, HTML, MathML, SVG, D-SI or UCUM.
+
+code-list value::
+a value of an external code list, such as the IEC Common Data Dictionary, attached to a registry entity.
+
+constant::
+a named scalar value — real or complex — with a unit or counted-item reference, published and versioned as a registry entity.
