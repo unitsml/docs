@@ -55,9 +55,6 @@ UnitsML UBL NDR subset specification
 `sources/unitsml-36820-localization/`:::
 UnitsML localization model specification
 
-`sources/unitsml-36821-logical-model/`:::
-UnitsML 2.0 logical model specification
-
 `design/tech-specs/`:::
 Design record for the specification series (drafts; the landed `sources/` documents are authoritative)
 

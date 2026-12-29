@@ -1,6 +1,6 @@
 # Architecture — the pma/unitsml multi-runtime stack (Ruby-first)
 
-Status: draft, 2026-10-28; last verified 2026-12-29 against the parsanol/lutaml/leptris orgs and GitHub issue states. Companion to the tech-spec set (README.md).
+Status: draft, 2026-10-28; last verified 2026-12-23 against the parsanol/lutaml/leptris orgs and GitHub issue states. Companion to the tech-spec set (README.md).
 
 ## 1. The governing principle
 
@@ -50,7 +50,7 @@ L0  Sources: .parg grammars · unitsdb YAML · vocabulary registry · LML
 
 ### 4.2 Future / open decisions
 
-- **UnitsML 2.0 logical model artifact**: produced as the UnitsML 2.0 logical model part (CalConnect 36821, `unitsml/docs/sources/unitsml-36821-logical-model/`, 2026-12-29). The model precedes the 2.0 schema work tracked by unitsml/docs#28 (Phase 2 specification parts) and unitsml/schemas#15 (roadmap). Do not duplicate those issues.
+- **UnitsML 2.0 logical model artifact**: no concrete logical model artifact exists in `unitsml/docs/sources` as of 2026-12-23. This is an explicit follow-up before any 2.0 schema work; tracked by unitsml/docs#28 (Phase 2 specification parts) and unitsml/schemas#15 (roadmap). Do not duplicate those issues.
 - **LML TypeScript realization**: open (re-homed from lutaml#1033 to the TS lane on the lutaml roadmap).
 - **Cross-language lanes**: the S7 items whose source issues are closed are landed; `parsanol-rs` replay, evaluator wasm/FFI packaging and `leptris-rs` are to be confirmed per repo before being marked done.
 
@@ -74,6 +74,6 @@ Umbrella: unitsml/unitsml-ruby#95 (closed). Specs: plurimath#525 (closed), units
 
 ## 6. Follow-ups (verified 2026-12-23)
 
-- **UnitsML 2.0 logical model artifact** — produced (`unitsml/docs/sources/unitsml-36821-logical-model/`, CalConnect 36821, 2026-12-29). Tracked in unitsml/docs#28 and unitsml/schemas#15; this ledger does not duplicate them.
+- **UnitsML 2.0 logical model artifact** — not yet produced (no artifact in `unitsml/docs/sources`). Tracked in unitsml/docs#28 and unitsml/schemas#15; this ledger does not duplicate them.
 - **LML TypeScript realization** — open; re-homed from lutaml#1033 to the TS lane.
 - **Remaining cross-language lanes** — parsanol-rs replay lane, evaluator wasm/FFI packaging, leptris-rs: confirm status in their repos.

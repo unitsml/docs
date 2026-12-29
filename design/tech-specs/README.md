@@ -2,7 +2,7 @@
 
 Drafts of the specification sets proposed in plurimath/plurimath#525 and unitsml/docs#10.
 
-Status (verified 2026-12-29): the drafts have been converted to AsciiDoc and have
+Status (verified 2026-12-23): the drafts have been converted to AsciiDoc and have
 landed. This directory is tracked in `unitsml/docs` under `design/tech-specs/`;
 the landed AsciiDoc sources are authoritative and the drafts are retained as the
 design record.
@@ -18,7 +18,6 @@ Landed UnitsML sources (`unitsml/docs`):
 - Part 7 XML usage — `sources/unitsml-36818-xml-usage/`
 - Part 8 Conformance — `sources/unitsml-36819-conformance/`
 - Part 9 Localization model — `sources/unitsml-36820-localization/`
-- Part 10 UnitsML 2.0 logical model — `sources/unitsml-36821-logical-model/`
 - Generated XSD specification — `sources/unitsml-xml-schema/`
 
 Landed Plurimath pages: `plurimath/plurimath/docs/`.
